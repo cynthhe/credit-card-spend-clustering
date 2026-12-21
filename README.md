@@ -61,4 +61,4 @@ The analysis uses the **Credit Card Transactions Dataset** from Kaggle (Priyam C
 
 * **PCA Variance Trade-off:** The first two principal components explain 36.20% of total variance across 23 features, meaning 2D projections simplify higher-dimensional cluster boundaries.
 * **Spherical Cluster Assumption:** K-Means assumes spherical, equally sized clusters and is sensitive to outliers. Future iterations should benchmark density-based (**DBSCAN**) or **Hierarchical Clustering** to capture non-spherical groupings.
-* **Temporal & Predictive Modeling:** Incorporating time-series features (monthly spend volatility, seasonality) and feeding cluster labels into downstream supervised models (e.g., gradient boosted trees or neural networks) could improve default risk prediction and product adoption forecasting.[cite: 1]
+* **Temporal & Predictive Modeling:** Incorporating time-series features (monthly spend volatility, seasonality) and feeding cluster labels into downstream supervised models (e.g., gradient boosted trees or neural networks) could improve default risk prediction and product adoption forecasting.
